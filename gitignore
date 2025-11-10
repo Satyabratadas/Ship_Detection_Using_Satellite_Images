@@ -1,8 +1,7 @@
-# Ignore macOS system files
 .DS_Store
 
-# Ignore dataset folder
+## ignore dataset folder
 ships_dataset/
 
-y_test_saved.npy
 X_test_saved.npy
+y_test_saved.npy
