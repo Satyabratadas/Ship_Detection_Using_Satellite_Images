@@ -1,0 +1,4 @@
+model,best_params,cv_best_f1,train_time_sec
+LogisticRegression,"{'clf__C': 0.1, 'pca__n_components': 200}",0.8199460008969164,49.31
+SVM,"{'clf__C': 10, 'pca__n_components': 200}",0.8137634277807765,33.44
+RandomForest,"{'clf__max_depth': 10, 'clf__n_estimators': 100, 'pca__n_components': 50}",0.9034336485890089,46.11

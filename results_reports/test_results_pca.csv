@@ -1,0 +1,4 @@
+model,test_accuracy,test_f1,cm_file
+LogisticRegression,0.93625,0.8771084337349397,test_cm_LogisticRegression_pca.png
+RandomForest,0.97125,0.9396325459317585,test_cm_RandomForest_pca.png
+SVM,0.9425,0.8826530612244898,test_cm_SVM_pca.png
