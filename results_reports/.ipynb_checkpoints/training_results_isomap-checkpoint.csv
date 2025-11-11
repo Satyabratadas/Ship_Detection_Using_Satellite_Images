@@ -1,0 +1,4 @@
+model,best_params,train_accuracy,train_time_sec
+LogisticRegression,"{'clf__C': 0.1, 'manifold__n_components': 10, 'manifold__n_neighbors': 5}",0.8793710689612123,332.68
+SVM,"{'clf__C': 0.1, 'manifold__n_components': 10, 'manifold__n_neighbors': 5}",0.868433762197906,357.28
+RandomForest,"{'clf__max_depth': 20, 'clf__n_estimators': 100, 'manifold__n_components': 10, 'manifold__n_neighbors': 10}",0.9231241057994892,625.8
