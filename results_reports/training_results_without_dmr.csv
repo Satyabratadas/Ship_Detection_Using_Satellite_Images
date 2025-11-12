@@ -1,0 +1,4 @@
+model,best_params,train_accuracy,train_time_sec,train_f1,cm_file
+Log_Reg,{'clf__C': 0.1},0.8101838465996396,892.82,0.9857408555486671,train_cm_Log_Reg.png
+SVM,{'clf__C': 0.1},0.7904944586530265,301.42,1.0,train_cm_SVM.png
+RF,"{'clf__max_depth': None, 'clf__n_estimators': 50}",0.8816951694098325,20.57,1.0,train_cm_RF.png

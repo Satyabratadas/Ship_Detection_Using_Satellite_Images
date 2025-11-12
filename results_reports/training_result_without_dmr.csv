@@ -1,4 +1,0 @@
-model,best_params,cv_best_f1,train_time_sec,cm_file
-LogisticRegression,{'clf__C': 0.1},0.8101838465996396,890.42,train_cm_LogisticRegression.png
-SVM,{'clf__C': 0.1},0.7904944586530265,325.88,train_cm_SVM.png
-RandomForest,"{'clf__max_depth': None, 'clf__n_estimators': 50}",0.8816951694098325,22.66,train_cm_RandomForest.png

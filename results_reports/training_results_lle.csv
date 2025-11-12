@@ -1,0 +1,4 @@
+model,best_params,train_accuracy,train_time_sec,cm_file,train_f1
+Log_Reg_lle,"{'clf__C': 10, 'lle__n_components': 50, 'lle__n_neighbors': 10}",0.6948920073920074,321.02358293533325,train_cm_Log_Reg_lle.png,0.7562776957163959
+SVM_lle,"{'clf__C': 10, 'lle__n_components': 50, 'lle__n_neighbors': 10}",0.7794173694835946,303.52034306526184,train_cm_SVM_lle.png,0.8319050758075148
+RF_lle,"{'clf__max_depth': 20, 'clf__n_estimators': 100, 'lle__n_components': 50, 'lle__n_neighbors': 5}",0.8066221773118325,561.5896048545837,train_cm_RF_lle.png,0.9756722151088348

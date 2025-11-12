@@ -1,4 +1,4 @@
-model,best_params,train_accuracy,train_time_sec
-LogisticRegression,"{'clf__C': 0.1, 'manifold__n_components': 10, 'manifold__n_neighbors': 5}",0.8793710689612123,332.68
-SVM,"{'clf__C': 0.1, 'manifold__n_components': 10, 'manifold__n_neighbors': 5}",0.868433762197906,357.28
-RandomForest,"{'clf__max_depth': 20, 'clf__n_estimators': 100, 'manifold__n_components': 10, 'manifold__n_neighbors': 10}",0.9231241057994892,625.8
+model,best_params,train_accuracy,train_time_sec,cm_file,train_f1
+Log_Reg_isomap,"{'clf__C': 1, 'iso__n_components': 10, 'iso__n_neighbors': 5}",0.87875,174.98,train_cm_Log_Reg_isomap.png,0.7895073576455535
+SVM_isomap,"{'clf__C': 0.1, 'iso__n_components': 10, 'iso__n_neighbors': 5}",0.8640625,165.47,train_cm_SVM_isomap.png,0.7426573426573426
+RF_isomap,"{'clf__max_depth': 20, 'clf__n_estimators': 100, 'iso__n_components': 10, 'iso__n_neighbors': 5}",0.9146875,284.72,train_cm_RF_isomap.png,0.9981214777708203

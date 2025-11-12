@@ -1,4 +1,4 @@
-model,test_accuracy,test_f1,cm_file
-LogisticRegression,0.9225,0.8577981651376146,test_cm_LogisticRegression.png
-RandomForest,0.9575,0.9086021505376344,test_cm_RandomForest.png
-SVM,0.9,0.8190045248868778,test_cm_SVM.png
+model,test_accuracy,test_f1,cm_file,test_time_sec
+Log_Reg,0.9225,0.8577981651376146,test_cm_Log_Reg.png,0.13
+RF,0.9575,0.9086021505376344,test_cm_RF.png,0.15
+SVM,0.9,0.8190045248868778,test_cm_SVM.png,0.12

@@ -1,4 +1,4 @@
-model,test_accuracy,test_f1,cm_file
-LogisticRegression,0.90375,0.9026491646269633,test_cm_LogisticRegression_isomap.png
-RandomForest,0.9325,0.9314084543367808,test_cm_RandomForest_isomap.png
-SVM,0.88125,0.8746926684314993,test_cm_SVM_isomap.png
+model,test_accuracy,test_f1,cm_file,test_time_sec
+Log_Reg_isomap,0.90375,0.9026491646269633,test_cm_Log_Reg_isomap.png,5.67
+RF_isomap,0.9425,0.9418954782076147,test_cm_RF_isomap.png,5.27
+SVM_isomap,0.88125,0.8746926684314993,test_cm_SVM_isomap.png,7.27

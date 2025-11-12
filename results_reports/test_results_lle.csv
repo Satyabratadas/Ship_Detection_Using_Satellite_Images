@@ -1,0 +1,4 @@
+model,test_accuracy,test_f1,cm_file,test_time_sec
+Log_Reg_lle,0.89625,0.8879529078651902,test_cm_Log_Reg_lle.png,3.03
+RF_lle,0.935,0.9340734649122808,test_cm_RF_lle.png,2.81
+SVM_lle,0.925,0.9223834418009176,test_cm_SVM_lle.png,2.9
