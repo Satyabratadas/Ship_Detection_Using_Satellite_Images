@@ -39,6 +39,10 @@ Test_saved_dataset/     # Saved test datasets
 ```
 You can directly download these resources and run the project locally.
 
+### Using Pretrained Models and Saved Datasets
+
+After downloading the `Trained_saved_model/` and `Test_saved_dataset/` folders, make sure to move **all files** into the main project directory (where your Jupyter Notebook or Python scripts are located). This ensures that the scripts can correctly locate the datasets and pretrained models for testing or further predictions.
+
 ## ⚙️ Environment Setup
 
 - Clone or download this repository.
