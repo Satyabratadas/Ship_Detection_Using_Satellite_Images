@@ -15,14 +15,14 @@ The dataset you will be working with is available for download in Canvas: [````s
 ## 🛰️ Ship Detection using Satellite Images
 **Using Logistic Regression, Random Forest, and Linear SVC with and without Dimensionality Reduction (PCA, Isomap, LLE)**
 
-## 📘 Overview
+## Overview
 
 This project aims to detect ships from satellite images using classical machine learning algorithms.
 Different dimensionality reduction techniques — PCA, Isomap, and LLE (Locally Linear Embedding) — are compared to analyze their effects on model performance.
 
 The models are trained on the ships dataset, which contains both ship and non-ship image patches, and the best-performing model is used to detect ships in full satellite scenes.
 
-## 📂 Dataset Information
+## Dataset Information
 
 Dataset Link: [Google Drive Folder](https://drive.google.com/drive/folders/1p8jlYPzYilS4sA43ABCzyCqWDzzU0EfN?usp=drive_link)
 
@@ -43,7 +43,7 @@ You can directly download these resources and run the project locally.
 
 After downloading the `Trained_saved_model/` and `Test_saved_dataset/` folders, make sure to move **all files** into the main project directory (where your Jupyter Notebook or Python scripts are located). This ensures that the scripts can correctly locate the datasets and pretrained models for testing or further predictions.
 
-## ⚙️ Environment Setup
+## Environment Setup
 
 - Clone or download this repository.
 - Create and activate a conda environment:
@@ -57,7 +57,7 @@ pip install -r requirements.txt
 ```
 - Run the Jupyter Notebook or Python scripts.
 
-## 🧠 Algorithms Used
+## Algorithms Used
 
 Three classifiers were trained and evaluated:
 - **Logistic Regression**
@@ -71,7 +71,7 @@ Each classifier was trained under three conditions:
   - **Isomap**
   - **Locally Linear Embedding (LLE)**
 
-## 📊 Performance Comparison
+## Performance Comparison
 All models were evaluated using:
 - **F1-Score**
 - **Accuracy**
@@ -109,7 +109,7 @@ detect_ships_in_scene("ships_dataset/scenes/scene_1.jpg")
 ```
 The function overlays red heatmaps where ships are predicted.
 
-## 🧮 How to Run the Detection
+## How to Run the Detection
 
 - Make sure your image_dir and ships_dataset/scenes paths are set correctly.
 - Load your best model:
@@ -150,12 +150,12 @@ project/
 └── README.md
 ```
 
-## 🚀 Next Steps to Improve
+## Next Steps to Improve
 - Use deep learning–based feature extraction (e.g., ResNet, VGG) for better spatial understanding.
 - Apply data augmentation (rotation, brightness, cropping) to improve generalization.
 - Balance dataset if class imbalance exists to reduce model bias.
 - Experiment with t-SNE or UMAP for nonlinear feature visualization.
 - Further tune Isomap hyperparameters like n_neighbors for better manifold representation.
 
-## 👨‍💻 Author
+## Author
 Satyabrata Das
