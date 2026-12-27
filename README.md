@@ -8,7 +8,7 @@
 This project aims to detect ships from satellite images using classical machine learning algorithms.
 Different dimensionality reduction techniques — PCA, Isomap, and LLE (Locally Linear Embedding) — are compared to analyze their effects on model performance.
 
-The models are trained on the ships dataset, which contains both ship and non-ship image patches, and the best-performing model is used to detect ships in full satellite scenes.
+The models are trained on the ships dataset, which contains both ship and non-ship image patches, and Random Forest with Isomap is used to detect ships in full satellite scenes.
 
 ## Dataset Information
 
@@ -65,19 +65,33 @@ All models were evaluated using:
 - **Accuracy**
 - **Training and Testing Time**
 
-| Classifier          | Method          | F1 Score    | Train Time (s) | Test Time (s) |
-| ------------------- | --------------- | ----------- | -------------- | ------------- |
-| Logistic Regression | Without DMR     | ...         | ...            | ...           |
-| Random Forest       | PCA             | ...         | ...            | ...           |
-| Random Forest       | Isomap *(Best)* | **Highest** | Low            | Fast          |
-| Linear SVC          | LLE             | ...         | ...            | ...           |
+Results on the 800 test patches (600 without a ship, 200 with one), sorted by accuracy:
+
+| Classifier | Features | Accuracy | F1 (ship class) | Train time (s) | Test time (s) |
+|---|---|---|---|---|---|
+| **Random Forest** | **PCA** | **96.88%** | **0.935** | 47.35 | 0.12 |
+| Random Forest | Without reduction | 95.75% | 0.909 | 20.57 | 0.15 |
+| Random Forest | Isomap | 94.25% | 0.881 | 284.72 | 5.27 |
+| Random Forest | LLE | 93.50% | 0.865 | 561.59 | 2.81 |
+| Logistic Regression | PCA | 92.75% | 0.857 | 40.51 | 0.11 |
+| Linear SVM | PCA | 92.63% | 0.848 | 32.72 | 0.09 |
+| Linear SVM | LLE | 92.50% | 0.835 | 303.52 | 2.90 |
+| Logistic Regression | Without reduction | 92.25% | 0.858 | 892.82 | 0.13 |
+| Logistic Regression | Isomap | 90.38% | 0.801 | 174.98 | 5.67 |
+| Linear SVM | Without reduction | 90.00% | 0.819 | 301.42 | 0.12 |
+| Logistic Regression | LLE | 89.63% | 0.748 | 321.02 | 3.03 |
+| Linear SVM | Isomap | 88.13% | 0.726 | 165.47 | 7.27 |
+
+Accuracy and times come from the CSV files in `results_reports/`. The F1 scores here are for the ship class, calculated the same way for every model from the confusion matrices in `plot_images/`. The CSV files for Isomap and LLE store a weighted F1 instead, which is higher and can't be compared with the others.
 
 ## Best Performing Model
 
-**Random Forest with Isomap**
-- Achieved the highest F1 score
-- Balanced training time and accuracy
-- Used for final ship detection in full satellite scenes
+**Random Forest with PCA**
+- Highest accuracy (96.88%, 775 of 800 test patches) and highest F1 score (0.935)
+- Only 4 false alarms and 21 missed ships
+- Much faster to test than Isomap or LLE
+
+**Random Forest with Isomap** (94.25%) is the model used for ship detection in full satellite scenes.
 
 ## Visualizations
 **Manifold Visualization**
@@ -91,7 +105,7 @@ All models were evaluated using:
 
 **Scene-level Detection**
 
-Using the best trained model (Random Forest + Isomap), ship regions are highlighted in red when detected from full satellite scenes.
+Using Random Forest + Isomap, ship regions are highlighted in red when detected from full satellite scenes.
 ```bash
 detect_ships_in_scene("ships_dataset/scenes/scene_1.jpg")
 ```
@@ -100,9 +114,9 @@ The function overlays red heatmaps where ships are predicted.
 ## How to Run the Detection
 
 - Make sure your image_dir and ships_dataset/scenes paths are set correctly.
-- Load your best model:
+- Load the scene model:
   ```bash
-  best_model = joblib.load("best_RandomForest_isomap.joblib")
+  best_model = joblib.load("best_RF_isomap.joblib")
   ```
 - Run detection:
    ```bash
